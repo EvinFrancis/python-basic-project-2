@@ -1,0 +1,15 @@
+import random
+
+rand=random.randint(1,100)
+while True:
+ num = int(input("guess the  a number between 1 and 100 ; "))
+ if num==rand:
+    print("you got the number  .....")
+    break
+ elif num>rand:
+    print('number is too high...')
+ elif num<rand:
+    print('number id too low....')
+ else:
+     print('not valid input...')
+ 
